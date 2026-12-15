@@ -61,7 +61,6 @@ export function startUpdates({ dataDir, productName, getWindow, onState, prepare
     autoUpdater = electronUpdater.autoUpdater;
     autoUpdater.logger = null;
   }
-
   installRequestTimeout(autoUpdater.httpExecutor);
   let channel = readUpdateChannel(dataDir);
   useUpdateChannel(autoUpdater, channel);
