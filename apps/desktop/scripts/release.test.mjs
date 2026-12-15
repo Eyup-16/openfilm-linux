@@ -27,6 +27,12 @@ test('Linux packaging configures deb, AppImage, desktop metadata, and disables u
   assert.match(script, /enableEmbeddedAsarIntegrityValidation: !linux/);
 });
 
+test('AppImage builds strip resources/package-type leaked by concurrent deb packaging (patches/app-builder-lib)', () => {
+  const require = createRequire(createRequire(new URL('../package.json', import.meta.url)).resolve('electron-builder/package.json'));
+  const util = readFileSync(require.resolve('app-builder-lib/out/targets/appimage/appImageUtil.js'), 'utf8');
+  assert.match(util, /fs\.remove\(path\.join\(stageDir,\s*"resources",\s*"package-type"\)\)/);
+});
+
 test('a Windows update replaces the program and keeps everything else in its folder, and one that fails changes nothing', {
   skip: process.platform !== 'win32', timeout: 900_000,
 }, async () => {

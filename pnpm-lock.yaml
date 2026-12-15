@@ -17,7 +17,7 @@ packageExtensionsChecksum: 2160f433bfc2874f8468ec67e4c4acaf
 
 patchedDependencies:
   app-builder-lib@26.15.3:
-    hash: hbz4sukldj5wal4a5sl22jfcbq
+    hash: 3d37gktrjfkwrdysogejunkv7m
     path: patches/app-builder-lib@26.15.3.patch
 
 importers:
@@ -7077,7 +7077,7 @@ snapshots:
     dependencies:
       color-convert: 2.0.1
 
-  app-builder-lib@26.15.3(patch_hash=hbz4sukldj5wal4a5sl22jfcbq)(dmg-builder@26.15.3):
+  app-builder-lib@26.15.3(patch_hash=3d37gktrjfkwrdysogejunkv7m)(dmg-builder@26.15.3):
     dependencies:
       '@electron/asar': 4.3.4
       '@electron/fuses': 1.8.0
@@ -7668,7 +7668,7 @@ snapshots:
 
   dmg-builder@26.15.3:
     dependencies:
-      app-builder-lib: 26.15.3(patch_hash=hbz4sukldj5wal4a5sl22jfcbq)(dmg-builder@26.15.3)
+      app-builder-lib: 26.15.3(patch_hash=3d37gktrjfkwrdysogejunkv7m)(dmg-builder@26.15.3)
       builder-util: 26.15.3
       fs-extra: 10.1.0
       js-yaml: 4.3.2
@@ -7714,7 +7714,7 @@ snapshots:
 
   electron-builder@26.15.3:
     dependencies:
-      app-builder-lib: 26.15.3(patch_hash=hbz4sukldj5wal4a5sl22jfcbq)(dmg-builder@26.15.3)
+      app-builder-lib: 26.15.3(patch_hash=3d37gktrjfkwrdysogejunkv7m)(dmg-builder@26.15.3)
       builder-util: 26.15.3
       builder-util-runtime: 9.7.0
       chalk: 4.1.2
